@@ -1,0 +1,6 @@
+evaluation,method,top_1_accuracy,top_3_accuracy
+4-fold cross-validation,1-NN baseline,0.9183673469387755,1.0
+4-fold cross-validation,Linear probe,0.8571428571428571,0.9591836734693877
+Independent test,1-NN baseline,0.6,0.6
+Independent test,Linear probe,0.55,0.95
+Independent test,Augmented linear probe,0.75,1.0

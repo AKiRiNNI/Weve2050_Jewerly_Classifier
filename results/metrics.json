@@ -1,0 +1,26 @@
+{
+  "evaluation": {
+    "method": "4-fold stratified cross-validation",
+    "random_state": 42,
+    "images": 49,
+    "classes": 10
+  },
+  "models": {
+    "1-NN": {
+      "top_1_accuracy": 0.9183673469387755,
+      "top_3_accuracy": 1.0
+    },
+    "Linear probe": {
+      "top_1_accuracy": 0.8571428571428571,
+      "top_3_accuracy": 0.9591836734693877
+    }
+  },
+  "comparison": {
+    "linear_minus_1nn_top_1": -0.061224489795918435,
+    "paired_bootstrap_95_percent_ci": [
+      -0.16326530612244897,
+      0.04081632653061224
+    ],
+    "exact_mcnemar_p_value": 0.453125
+  }
+}

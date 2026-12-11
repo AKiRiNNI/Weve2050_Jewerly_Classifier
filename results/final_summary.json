@@ -1,0 +1,24 @@
+{
+  "reference_images": 49,
+  "independent_test_images": 20,
+  "reference_class_counts": {
+    "SKU_01": 5,
+    "SKU_02": 5,
+    "SKU_03": 5,
+    "SKU_04": 5,
+    "SKU_05": 5,
+    "SKU_06": 5,
+    "SKU_07": 4,
+    "SKU_08": 5,
+    "SKU_09": 5,
+    "SKU_10": 5
+  },
+  "independent_test_class_counts": {
+    "SKU_09": 10,
+    "SKU_10": 10
+  },
+  "best_independent_method": "Augmented ResNet50 embeddings + linear probe",
+  "best_independent_top_1": 0.75,
+  "best_independent_top_3": 1.0,
+  "statistical_note": "On 20 independent images, the augmented linear probe improved Top-1 by 25 percentage points over augmented 1-NN; exact McNemar p=0.125, so the difference is not significant at alpha=0.05."
+}

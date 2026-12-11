@@ -1,0 +1,38 @@
+{
+  "evaluation": {
+    "method": "independent robustness test",
+    "training_images": 441,
+    "test_images": 20,
+    "training_classes": 10,
+    "test_class_counts": {
+      "SKU_09": 10,
+      "SKU_10": 10
+    }
+  },
+  "models": {
+    "1-NN": {
+      "top_1_accuracy": 0.5,
+      "top_3_accuracy": 0.55,
+      "per_class_top_1": {
+        "SKU_09": 0.8,
+        "SKU_10": 0.2
+      }
+    },
+    "Linear probe": {
+      "top_1_accuracy": 0.75,
+      "top_3_accuracy": 1.0,
+      "per_class_top_1": {
+        "SKU_09": 0.7,
+        "SKU_10": 0.8
+      }
+    }
+  },
+  "comparison": {
+    "linear_minus_1nn_top_1": 0.25,
+    "paired_bootstrap_95_percent_ci": [
+      0.0,
+      0.5
+    ],
+    "exact_mcnemar_p_value": 0.125
+  }
+}
